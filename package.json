@@ -42,7 +42,7 @@
     "uuid": "14.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@tomsd/md-book": "2.1.0",
     "@types/node": "26.6.12",
     "@types/uuid": "11.0.0",
@@ -50,7 +50,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "tsdown": "0.23.10",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
